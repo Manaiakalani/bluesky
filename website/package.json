@@ -64,13 +64,7 @@
     "websocket-driver": "0.8.3",
     "websocket-extensions": "0.3.0",
     "parse5": "8.1.1",
-    "domutils@3": "4.1.0",
-    "domhandler@5": "6.0.1",
-    "cheerio": {
-      "htmlparser2": {
-        "domutils": "4.1.0",
-        "domhandler": "6.0.1"
-      }
-    }
+    "domutils": "4.1.0",
+    "domhandler@5": "6.0.1"
   }
 }
