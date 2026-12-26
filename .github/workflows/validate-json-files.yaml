@@ -1,6 +1,11 @@
+name: Validate JSON files
+
 on:
   pull_request:
     types: [opened, edited, synchronize]
+
+permissions:
+  contents: read
 
 jobs:
   validate_json_files:
