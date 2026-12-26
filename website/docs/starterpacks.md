@@ -1,6 +1,7 @@
 ---
 sidebar_position: 2
 title: 🚀 Starter packs
+description: "Curated Bluesky starter packs for the Microsoft community: MVPs, Azure, .NET, Intune, Security, Power Platform, and more."
 slug: /starterpacks
 hide_table_of_contents: true
 ---

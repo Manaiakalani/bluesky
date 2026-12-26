@@ -1,6 +1,7 @@
 ---
 sidebar_position: 3
 title: 🌟 Tips
+description: "Tips and tools for Bluesky: custom domains, follower importers, analytics, custom feeds, labelers, and alternative clients."
 slug: /tips
 hide_table_of_contents: true
 ---

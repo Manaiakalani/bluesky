@@ -14,21 +14,28 @@ export default function Start() {
       />
       <Layout>
         <Head>
-          <meta property="og:url" content="https://bluesky.ms" />
+          <link rel="canonical" href="https://bluesky.ms/" />
+          <meta
+            name="description"
+            content="Search bluesky.ms to find and follow the Microsoft community on Bluesky: MVPs, Microsoft employees, and community folks, plus starter packs and tips."
+          />
+
+          <meta property="og:url" content="https://bluesky.ms/" />
           <meta property="og:type" content="website" />
+          <meta property="og:site_name" content="Bluesky.ms" />
           <meta property="og:title" content="Search bluesky.ms" />
           <meta property="og:description" content="Use this page to search for the Microsoft community on bluesky.ms." />
           <meta property="og:image" content="https://bluesky.ms/OpenGraphImage.png" />
           <meta property="og:image:alt" content="Screenshot of bluesky.ms home page with the text 'Crowd sourced database of Bluesky profiles!'" />
 
           <meta name="twitter:card" content="summary_large_image" />
-          <meta property="twitter:domain" content="bluesky.ms" />
-          <meta property="twitter:site" content="@merill" />
-          <meta property="twitter:url" content="https://bluesky.ms" />
+          <meta name="twitter:domain" content="bluesky.ms" />
+          <meta name="twitter:site" content="@merill" />
+          <meta name="twitter:url" content="https://bluesky.ms/" />
           <meta name="twitter:title" content="Search bluesky.ms" />
           <meta name="twitter:description" content="Use this page to search for the Microsoft community on bluesky.ms." />
           <meta name="twitter:image" content="https://bluesky.ms/OpenGraphImage.png" />
-          <meta property="twitter:image:alt" content="Screenshot of bluesky.ms home page with the text 'Crowd sourced database of bluesky.ms profiles!'" />
+          <meta name="twitter:image:alt" content="Screenshot of bluesky.ms home page with the text 'Crowd sourced database of bluesky.ms profiles!'" />
         </Head>
 
         <main className="container margin-vert--lg">

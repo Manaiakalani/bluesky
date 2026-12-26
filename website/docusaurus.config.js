@@ -16,8 +16,29 @@ const config = {
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'merill', // Usually your GitHub org/user name.
+  organizationName: 'Manaiakalani', // Usually your GitHub org/user name.
   projectName: 'bluesky', // Usually your repo name.
+
+  // Global <head> tags added to every page. Page-specific tags (title,
+  // description, canonical, Open Graph) live in the page components/docs.
+  headTags: [
+    {
+      tagName: 'meta',
+      attributes: { name: 'keywords', content: 'bluesky.ms, Bluesky directory, Microsoft community, Microsoft MVPs, Bluesky starter packs, Docusaurus' },
+    },
+    {
+      tagName: 'meta',
+      attributes: { property: 'og:site_name', content: 'Bluesky.ms' },
+    },
+    {
+      tagName: 'meta',
+      attributes: { property: 'og:locale', content: 'en_US' },
+    },
+    {
+      tagName: 'meta',
+      attributes: { name: 'twitter:site', content: '@merill' },
+    },
+  ],
 
   // Even if you don't use internalization, you can use this field to set useful
   // metadata like html lang. For example, if your site is Chinese, you may want
@@ -38,7 +59,7 @@ const config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/merill/bluesky/tree/main/website',
+            'https://github.com/Manaiakalani/bluesky/tree/main/website',
         },
         blog: false,
         theme: {
@@ -87,7 +108,7 @@ const config = {
             position: 'right',
           },
           {
-            href: 'https://github.com/merill/bluesky',
+            href: 'https://github.com/Manaiakalani/bluesky',
             className: 'header-github-link',
             'aria-label': 'GitHub repository',
             position: 'right',

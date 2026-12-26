@@ -1,6 +1,7 @@
 ---
 sidebar_position: 4
 title: 🖥 About Bluesky.ms
+description: "About Bluesky.ms, a community-built, crowd-sourced directory of the Microsoft community on Bluesky. Not a Microsoft service."
 slug: /about
 hide_table_of_contents: true
 ---
